@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HarvestIQ | Data-Driven Farming</title>
+    <meta name="description"
+        content="HarvestIQ helps modern farms increase yield, reduce waste, and make better decisions with practical data tools." />
+    <meta property="og:title" content="HarvestIQ | Data-Driven Farming" />
+    <meta property="og:description"
+        content="Increase farm performance with practical analytics, forecasting, and field insights." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="logo" href="#" aria-label="HarvestIQ home">HarvestIQ</a>
+            <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="siteNav">
+                Menu
+            </button>
+            <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#solutions">Solutions</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Smarter decisions for modern farms</p>
+                    <h1>Turn field data into better harvests.</h1>
+                    <p class="lead">
+                        HarvestIQ combines crop analytics, weather-aware planning, and clear dashboards so growers can
+                        act fast and grow with confidence.
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="#contact">Book a Demo</a>
+                        <a class="btn btn-secondary" href="#solutions">Explore Solutions</a>
+                    </div>
+                </div>
+                <aside class="hero-card" aria-label="Key metrics">
+                    <h2>Typical client outcomes</h2>
+                    <ul>
+                        <li><strong>+18%</strong> average yield increase</li>
+                        <li><strong>-22%</strong> fertilizer waste reduction</li>
+                        <li><strong>3x</strong> faster seasonal planning</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="solutions" class="section">
+            <div class="container">
+                <h2>Built for practical farm operations</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Field Performance Tracking</h3>
+                        <p>Monitor yields, soil indicators, and crop health in one place with easy visual reports your
+                            whole team can use.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Seasonal Forecasting</h3>
+                        <p>Blend historical trends with current conditions to make informed decisions on planting,
+                            irrigation, and resource allocation.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Actionable Alerts</h3>
+                        <p>Get notified about potential risks early—so you can respond before weather shifts, pests, or
+                            input costs impact results.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="section section-alt">
+            <div class="container">
+                <h2>Why teams choose HarvestIQ</h2>
+                <p>
+                    We design data workflows around how farms really work: simple setup, clear insights, and
+                    recommendations that translate into daily action.
+                </p>
+            </div>
+        </section>
+
+        <section id="process" class="section">
+            <div class="container">
+                <h2>Our AI-assisted implementation process</h2>
+                <ol class="steps">
+                    <li><strong>Discover:</strong> Define business goals, audiences, and content priorities.</li>
+                    <li><strong>Prototype:</strong> Use AI-supported wireframes to test layout and messaging quickly.
+                    </li>
+                    <li><strong>Build:</strong> Implement accessible, responsive front-end components with clean
+                        semantic code.</li>
+                    <li><strong>Optimize:</strong> Improve copy, SEO metadata, and performance before launch.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-contact">
+            <div class="container">
+                <h2>Let’s build your next high-performing site.</h2>
+                <p>Tell us your goals and we’ll map a practical roadmap from concept to launch.</p>
+                <form id="demoForm" class="contact-form" aria-label="Book a demo form">
+                    <label>
+                        Name
+                        <input type="text" name="name" autocomplete="name" required />
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" autocomplete="email" required />
+                    </label>
+                    <label>
+                        Company
+                        <input type="text" name="company" autocomplete="organization" />
+                    </label>
+                    <label>
+                        Message
+                        <textarea name="message" rows="4" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Book Demo</button>
+                    <p id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> HarvestIQ. Data-backed growth for modern agriculture.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
